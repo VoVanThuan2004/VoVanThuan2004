@@ -40,17 +40,4 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=VoVanThuan2004&theme=transparent&hide_border=true&fire=1E90FF&ring=1E90FF" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VoVanThuan2004&layout=compact&theme=transparent&title_color=1E90FF&text_color=000000&hide_border=true" alt="Top Languages" />
-</p>
 
-<!-- ===== TROPHY ===== -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VoVanThuan2004&theme=onedark&no-frame=true&row=1&column=6" alt="Trophy" />
-</p>
-
-<!-- ===== SNAKE (optional) ===== -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VoVanThuan2004/VoVanThuan2004/output/snake-dark.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/VoVanThuan2004/VoVanThuan2004/output/snake.svg" />
-</picture>
