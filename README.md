@@ -36,7 +36,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VoVanThuan2004&show_icons=true&theme=transparent&title_color=1E90FF&text_color=000000&icon_color=1E90FF&hide_border=true" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=VoVanThuan2004&theme=transparent&hide_border=true&fire=1E90FF&ring=1E90FF" alt="GitHub Streak" />
 </p>
 
