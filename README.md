@@ -1,7 +1,7 @@
 <!-- ===== HEADER ===== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Vo%20Van%20Thuan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Vietnam&descSize=18&descAlignY=58&animation=fadeIn" alt="Vo Van Thuan - Full-Stack Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Vo%20Van%20Thuan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Vo Van Thuan - Full-Stack Developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=1E90FF&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;ReactJS+%7C+ASP.NET+Core+%7C+Spring+Boot+%7C+NodeJS;Clean+code.+Scalable+apps.+Real+impact." alt="Typing SVG" />
 
@@ -21,11 +21,11 @@
 <!-- ===== ABOUT ME ===== -->
 ## About Me
 
-I'm a Full-Stack Developer from Vietnam who enjoys building clean, scalable web applications, from the interface users touch to the services and databases behind it.
+I'm a Full-Stack Developer who enjoys learning new technologies, building clean, scalable web applications, from the interface users touch to the services and databases behind it.
 
 - **Frontend:** HTML, CSS, Tailwind CSS, ReactJS
 - **Backend:** C#, ASP.NET, Java, Spring Boot, NodeJS
-- **Database:** MySQL, PostgreSQL, MongoDB
+- **Database:** SQL Server, MySQL, PostgreSQL, MongoDB
 - **Contact:** vovanthuan0409@gmail.com
 
 > *"Great code is written for humans first, machines second."*
@@ -61,6 +61,7 @@ I'm a Full-Stack Developer from Vietnam who enjoys building clean, scalable web 
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" />
         <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=light" alt="Database" />
       </picture>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="SQL Server" />
     </td>
   </tr>
   <tr>
